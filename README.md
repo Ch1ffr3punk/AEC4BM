@@ -1,6 +1,6 @@
-# AEC to Bitmessage
+# AEC for Bitmessage
 
-[AEC](https://github.com/Ch1ffr3punk/AEC) to Bitmessage is intended for users of [Peter's](https://x.com/PeterSurda) [Bitmessage](https://github.com/Bitmessage/PyBitmessage) client, wishing to send air-gapped encrypted messages from their offline PC.   
+[AEC](https://github.com/Ch1ffr3punk/AEC) for Bitmessage is intended for users of [Peter's](https://x.com/PeterSurda) [Bitmessage](https://github.com/Bitmessage/PyBitmessage) client, wishing to send air-gapped encrypted messages from their offline PC.   
 
 ## Workflow
 
