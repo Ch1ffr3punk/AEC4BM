@@ -10,4 +10,4 @@ That's all.
 
 ![AEC4BM](img/1.png)
 
-AEC to Bitmessage is dedicated to Alice and Bob.
+AEC for Bitmessage is dedicated to Alice and Bob.
